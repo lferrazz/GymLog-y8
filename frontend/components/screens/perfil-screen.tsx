@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { useRouter } from "next/navigation"
-import { Mail, Menu, LogOut, ShieldCheck } from "lucide-react"
+import { Mail, Menu, LogOut } from "lucide-react"
 import { M3Button, M3IconButton, M3TopAppBar } from "@/components/m3"
 import { useAviso, useSessao } from "@/components/providers"
 import { AppDrawer } from "@/components/widgets/app-drawer"
@@ -43,10 +43,6 @@ export function PerfilScreen() {
         <p className="mt-1 inline-flex items-center gap-2 text-sm text-muted-foreground">
           <Mail className="h-4 w-4" aria-hidden />
           {usuario.email}
-        </p>
-
-        <p className="mt-8 inline-flex items-center gap-2 rounded-xl bg-muted/50 px-4 py-3 text-sm text-muted-foreground">
-          <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden />A API reconheceu o seu token.
         </p>
 
         <M3Button variant="outlined" className="mt-8 w-full" onClick={sair}>

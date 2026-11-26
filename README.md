@@ -15,8 +15,8 @@ Projeto da disciplina Programação para Web III (IFG Câmpus Jataí).
 
 | O quê | Endereço |
 |---|---|
-| App | _preencher depois do deploy_ |
-| API (Swagger) | _preencher depois do deploy_ `/docs` |
+| App | <https://gymlogs.up.railway.app> |
+| API (Swagger) | <https://api-production-dadf2b94.up.railway.app/docs> |
 
 ## As seis funcionalidades
 
